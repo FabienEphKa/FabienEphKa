@@ -6,7 +6,7 @@
 
 J’ai encadré des équipes de techniciens de support et piloté des projets de déploiement, de la coordination des prestataires à l’accompagnement des utilisateurs. Côté projets personnels, je développe pour le web et macOS. J’y explore l’IA locale, l’automatisation et la recherche en sources ouvertes (OSINT).
 
-## Quatre projets à découvrir
+## Cinq projets à découvrir
 
 | Projet | Ce que j’ai créé |
 | --- | --- |
@@ -14,6 +14,7 @@ J’ai encadré des équipes de techniciens de support et piloté des projets de
 | [SCORPIOSINT](https://github.com/FabienEphKa/SCORPIOSINT) | Une application macOS qui centralise des outils et services de recherche en sources ouvertes. Portage Windows prévu. |
 | [ATYPIKIA](https://github.com/FabienEphKa/ATYPIKIA) | Une plateforme francophone de pré-dépistage et d’orientation autour de la neurodiversité. |
 | [LazyBrady](https://github.com/FabienEphKa/LazyBrady) | Une application macOS en développement pour organiser la recherche d’emploi et le suivi des candidatures, avec une extension Chrome et de l’IA locale. Portage Windows prévu. |
+| [VOXKA](https://github.com/FabienEphKa/VOXKA) | Mon studio vocal sur Mac pour cloner ma voix, transcrire mes enregistrements et faire parler mes textes en plusieurs langues, en local et sans abonnement. En développement. |
 
 Les dépôts publics présentent les projets, leurs fonctionnalités et leurs captures d’écran.
 
